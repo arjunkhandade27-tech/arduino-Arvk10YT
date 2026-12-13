@@ -11,7 +11,7 @@ author_profile: true
 
 Arduino is an open-source electronics platform that combines easy-to-use hardware (programmable circuit boards) and software (the Arduino IDE) to build interactive projects. Explore my builds, components, and code below.
 
-<img alt="Arduino Hub Banner" src="https://github.com" />
+<img width="525" height="294" alt="image" src="https://github.com/user-attachments/assets/a73ba86b-3e4a-454e-9163-465645372daf" />
 
 ## Main Types of Arduino Boards
 
