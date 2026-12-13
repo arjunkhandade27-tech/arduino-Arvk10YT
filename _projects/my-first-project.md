@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/1657edd7-aacb-4ea8-9316-bbbad6c74e49
+
 ---
 title: "Arduino Reaction Speed Game"
 excerpt: "Test how fast you can react when an LED lights up using an Arduino, push button, and buzzer."
@@ -6,6 +10,8 @@ toc_sticky: true
 ---
 
 My project is an Arduino Reaction Speed Game. The aim is to test how fast a person can react when an LED lights up. The game uses an Arduino, an LED, a push button, and a buzzer. I built this project to learn more about Arduino programming, electronics, and how input and output components work together.
+
+https://github.com/user-attachments/assets/e43a951d-2509-4d68-9cd4-36dd7a583a66
 
 ## How It Works
 1. The player presses the push button to start the game.
