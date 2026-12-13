@@ -1,7 +1,4 @@
 
-
-https://github.com/user-attachments/assets/1657edd7-aacb-4ea8-9316-bbbad6c74e49
-
 ---
 title: "Arduino Reaction Speed Game"
 excerpt: "Test how fast you can react when an LED lights up using an Arduino, push button, and buzzer."
