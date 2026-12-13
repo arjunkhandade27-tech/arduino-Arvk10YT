@@ -1,0 +1,29 @@
+title: "Arduino Project Showcase"
+subtitle: "Hardware & Interactive Electronics"
+name: "arjunkhandade27-tech"
+description: "Documentation, wiring guides, and Arduino sketches."
+url: "https://github.io"
+baseurl: "/arduino-Arvk10YT"
+
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+minimal_mistakes_skin: "dark" # Options: "default", "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
+
+plugins:
+  - jekyll-include-cache
+
+author:
+  name: "Arjun Khandade"
+  bio: "Building interactive projects with Arduino."
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com"
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      author_profile: true
+      toc: true
+      toc_sticky: true
