@@ -28,7 +28,6 @@ My project is an Arduino Reaction Speed Game. The aim is to test how fast a pers
 * **Prototyping:** Breadboard and jumper wires
 
 ## My Code
-```cpp
 const int ledPin = 8;
 const int buttonPin = 2;
 const int buzzerPin = 9;
