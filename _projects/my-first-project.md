@@ -1,39 +1,28 @@
 ---
-title: "Your Project Title Here"
-excerpt: My project is an Arduino Reaction Speed Game. The aim is to test how fast a person can react when an LED lights up. The game uses an Arduino, an LED, a push button and a buzzer. I built this project to learn more about Arduino programming, electronics and how input and output components work together.
+title: "Arduino Reaction Speed Game"
+excerpt: "Test how fast you can react when an LED lights up using an Arduino, push button, and buzzer."
+toc: true
+toc_sticky: true
 ---
 
-Write your own description here! You can explain how your project works, what inspired you to build it, or any challenges you solved in plain paragraphs.
+My project is an Arduino Reaction Speed Game. The aim is to test how fast a person can react when an LED lights up. The game uses an Arduino, an LED, a push button, and a buzzer. I built this project to learn more about Arduino programming, electronics, and how input and output components work together.
 
 ## How It Works
-1-The player presses the push button to start the game.
-
-2-The Arduino waits for a random amount of time between 2 and 5 seconds.
-
-3-The LED connected to pin D8 turns ON to signal GO.
-
-4-The buzzer connected to pin D9 makes a sound.
-
-5-The player presses the button as quickly as possible.
-
-6-The Arduino calculates the reaction time in milliseconds.
-
-7- The result appears in the Serial Monitor.
+1. The player presses the push button to start the game.
+2. The Arduino waits for a random amount of time between 2 and 5 seconds.
+3. The LED connected to pin D8 turns ON to signal GO.
+4. The buzzer connected to pin D9 makes a sound.
+5. The player presses the button as quickly as possible.
+6. The Arduino calculates the reaction time in milliseconds.
+7. The result appears in the Serial Monitor.
 
 ## Components Used
-1-Arduino Uno
-
-2-Red LED
-
-3-1kΩ resistor
-
-4-Push button
-
-5-Buzzer
-
-6-Breadboard
-
-7-Jumper wires
+* **Microcontroller:** Arduino Uno
+* **LED:** Red LED (Pin D8)
+* **Resistor:** 1kΩ resistor
+* **Input:** Push button (Pin D2)
+* **Output:** Piezo buzzer (Pin D9)
+* **Prototyping:** Breadboard and jumper wires
 
 ## My Code
 ```cpp
