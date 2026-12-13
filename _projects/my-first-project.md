@@ -28,6 +28,9 @@ My project is an Arduino Reaction Speed Game. The aim is to test how fast a pers
 * **Prototyping:** Breadboard and jumper wires
 
 ## My Code
+// Reaction Speed Game
+
+// Pins
 const int ledPin = 8;
 const int buttonPin = 2;
 const int buzzerPin = 9;
@@ -79,10 +82,12 @@ void loop() {
   digitalWrite(ledPin, LOW);
   noTone(buzzerPin);
 
+  // Display reaction time
   Serial.print("YOUR REACTION TIME: ");
   Serial.print(reactionTime);
   Serial.println(" ms");
 
   delay(2000);
+
   Serial.println("PRESS TO PLAY AGAIN!");
 }
